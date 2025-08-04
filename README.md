@@ -1,0 +1,4 @@
+- Handled four operations: +, -, *, /
+- Used switch statement to perform the selected operation
+- Handled division by zero with a safety check
+- Displayed the result in the console
